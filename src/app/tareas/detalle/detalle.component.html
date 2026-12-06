@@ -1,0 +1,9 @@
+<ActionBar title="Detalle">
+  <NavigationButton text="Volver" android.systemIcon="ic_menu_back" (tap)="volver()"></NavigationButton>
+</ActionBar>
+
+<StackLayout padding="16">
+  <Image src="res://icono_curso" width="96" height="96"></Image>
+  <Label [text]="tarea?.titulo" fontSize="22" textWrap="true"></Label>
+  <Label [text]="tarea?.detalle" textWrap="true"></Label>
+</StackLayout>

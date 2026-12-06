@@ -1,0 +1,4 @@
+.pagina { padding: 16; }
+.item { padding: 14; margin-bottom: 8; border-width: 1; }
+.titulo { font-size: 20; color: #2e7d32; margin-bottom: 12; }
+.item { border-color: #2e7d32; border-radius: 4; }

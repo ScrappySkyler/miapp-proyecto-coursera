@@ -1,0 +1,10 @@
+<ActionBar title="Tareas">
+  <ActionItem text="Menu" ios.position="left" (tap)="abrirMenu()"></ActionItem>
+</ActionBar>
+
+<StackLayout class="pagina">
+  <Label class="titulo" [text]="'Plataforma: ' + plataforma"></Label>
+  <StackLayout *ngFor="let tarea of tareas" class="item" (tap)="verDetalle(tarea.id)">
+    <Label [text]="tarea.titulo" textWrap="true"></Label>
+  </StackLayout>
+</StackLayout>
